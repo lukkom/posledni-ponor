@@ -1,0 +1,4 @@
+# Zdrojové propozice – nepublikovat
+*.pdf
+
+.vercel

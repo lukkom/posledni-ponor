@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poslední ponor 2026 · Splav u Stříteže nad Bečvou</title>
+<meta name="description" content="Poslední koupání roku v Bečvě u splavu ve Střítěži nad Bečvou. 31. 12. 2026, společný ponor ve 12:31. Pořádají Nemrazy od splavu.">
+<meta name="theme-color" content="#0d1b33">
+
+<!-- Náhled při sdílení (Facebook, WhatsApp…). Po nahrání na doménu doplňte do og:image a og:url plnou adresu. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Poslední ponor · 31. 12. ve 12:31">
+<meta property="og:description" content="Rozlučte se s rokem v ledové Bečvě. Ohniště, čaj, přípitek ve vodě, soutěž o nejlepší kulich a tombola.">
+<meta property="og:image" content="img/ponor.jpg">
+<meta property="og:locale" content="cs_CZ">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #0d1b33;
+    --navy-2: #13284a;
+    --ice: #eef5fb;
+    --ice-2: #d9e8f5;
+    --frost: #9cc3e4;
+    --ember: #f0773a;
+    --ember-dark: #c85a22;
+    --text: #1a2638;
+    --muted: #5a6a80;
+    --radius: 18px;
+    --wrap: 1080px;
+    --display: "Bricolage Grotesque", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--ice);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; letter-spacing: -0.01em; }
+  .wrap { width: min(var(--wrap), 100% - 40px); margin-inline: auto; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background:
+      radial-gradient(1200px 500px at 80% -10%, #2a4f80 0%, transparent 60%),
+      radial-gradient(900px 500px at 0% 110%, #1d3a63 0%, transparent 60%),
+      var(--navy);
+    padding: 28px 0 0;
+  }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    font-size: 14px; color: var(--frost);
+  }
+  .topbar a { text-decoration: none; font-weight: 600; color: #fff; opacity: .85; }
+  .topbar a:hover { opacity: 1; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; letter-spacing: .02em; }
+  .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ember); box-shadow: 0 0 12px var(--ember); }
+
+  .hero-inner { position: relative; z-index: 2; padding: 72px 0 64px; text-align: center; }
+  .eyebrow {
+    display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--frost); border: 1px solid rgba(156,195,228,.35); border-radius: 999px; padding: 6px 14px;
+  }
+  .hero h1 {
+    font-size: clamp(56px, 11vw, 128px);
+    font-weight: 800;
+    margin: 22px 0 8px;
+    background: linear-gradient(180deg, #fff 30%, var(--ice-2) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero .place { font-size: clamp(18px, 2.4vw, 22px); color: var(--ice-2); margin: 0; }
+
+  .when {
+    display: inline-flex; align-items: stretch; margin-top: 36px;
+    background: #fff; color: var(--navy); border-radius: 22px; overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+  }
+  .when > div { padding: 16px 26px; text-align: left; }
+  .when small { display: block; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .when strong { font-family: var(--display); font-size: clamp(28px, 5vw, 44px); font-weight: 800; line-height: 1.1; }
+  .when .time { background: var(--ember); color: #fff; }
+  .when .time small { color: rgba(255,255,255,.85); }
+
+  .countdown { display: flex; justify-content: center; gap: 12px; margin: 36px 0 0; flex-wrap: wrap; }
+  .countdown .unit {
+    min-width: 84px; padding: 12px 10px; border-radius: 14px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12);
+  }
+  .countdown b { display: block; font-family: var(--display); font-size: 34px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .countdown span { font-size: 12px; color: var(--frost); text-transform: uppercase; letter-spacing: .08em; }
+  .countdown-msg { margin-top: 36px; font-family: var(--display); font-size: 26px; font-weight: 700; }
+
+  .actions { display: flex; justify-content: center; gap: 12px; margin-top: 36px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; border-radius: 999px; font-weight: 600; font-size: 16px;
+    text-decoration: none; border: 0; cursor: pointer; font-family: inherit;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--ember); color: #fff; }
+  .btn-primary:hover { background: var(--ember-dark); }
+  .btn-ghost { background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.25); }
+  .btn-ghost:hover { background: rgba(255,255,255,.18); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  .wave { display: block; width: 100%; height: 70px; position: relative; z-index: 2; }
+
+  .snow { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+  .snow i {
+    position: absolute; top: -10px; width: 6px; height: 6px; border-radius: 50%;
+    background: #fff; opacity: .6; animation: fall linear infinite;
+  }
+  @keyframes fall { to { transform: translate3d(30px, 110vh, 0); } }
+
+  /* ---------- Sections ---------- */
+  section { padding: 88px 0; }
+  .section-head { max-width: 640px; margin-bottom: 40px; }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ember-dark); }
+  .section-head h2 { font-size: clamp(32px, 5vw, 48px); font-weight: 800; color: var(--navy); margin-top: 8px; }
+
+  .intro { padding-top: 40px; }
+  .intro-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+  .intro p.lead { font-size: clamp(20px, 2.4vw, 24px); line-height: 1.5; color: var(--navy); margin: 0 0 18px; }
+  .intro p { color: var(--muted); margin: 0; }
+  .photo { border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 60px rgba(13,27,51,.25); transform: rotate(1.2deg); }
+  .stat { display: flex; gap: 28px; margin-top: 28px; }
+  .stat div { border-left: 3px solid var(--ember); padding-left: 14px; }
+  .stat b { display: block; font-family: var(--display); font-size: 30px; color: var(--navy); line-height: 1.1; }
+  .stat span { font-size: 14px; color: var(--muted); }
+
+  /* Co můžete čekat */
+  .expect { background: #fff; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: var(--ice); border-radius: var(--radius); padding: 26px 24px;
+    border: 1px solid var(--ice-2);
+  }
+  .card .ico { font-size: 34px; line-height: 1; }
+  .card h3 { font-size: 21px; color: var(--navy); margin: 16px 0 6px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  /* Program */
+  .program { background: var(--navy); color: #fff; }
+  .program .section-head h2 { color: #fff; }
+  .program .kicker { color: var(--ember); }
+  .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+  .timeline::before {
+    content: ""; position: absolute; left: 152px; top: 8px; bottom: 8px; width: 2px;
+    background: linear-gradient(var(--frost), rgba(156,195,228,.15));
+  }
+  .timeline li { display: grid; grid-template-columns: 140px 1fr; gap: 36px; padding: 0 0 34px; position: relative; }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline li::before {
+    content: ""; position: absolute; left: 146px; top: 8px; width: 14px; height: 14px; border-radius: 50%;
+    background: var(--navy); border: 2px solid var(--frost);
+  }
+  .timeline li.key::before { background: var(--ember); border-color: var(--ember); box-shadow: 0 0 0 6px rgba(240,119,58,.25); }
+  .timeline time { font-family: var(--display); font-weight: 700; font-size: 22px; text-align: right; white-space: nowrap; color: var(--ice-2); line-height: 1.3; }
+  .timeline li.key time { color: var(--ember); font-size: 28px; }
+  .timeline h3 { font-size: 22px; margin-bottom: 6px; }
+  .timeline p { margin: 0; color: #b9cbe0; max-width: 620px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    background: rgba(156,195,228,.15); color: var(--frost); padding: 3px 10px; border-radius: 999px; margin-left: 8px; vertical-align: middle; font-family: var(--body); }
+
+  /* Co s sebou + kde */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel { background: #fff; border-radius: var(--radius); padding: 34px; border: 1px solid var(--ice-2); }
+  .panel h2 { font-size: 30px; color: var(--navy); margin-bottom: 20px; }
+  .checklist { list-style: none; margin: 0; padding: 0; }
+  .checklist li { display: flex; gap: 14px; padding: 12px 0; border-top: 1px dashed var(--ice-2); }
+  .checklist li:first-child { border-top: 0; padding-top: 0; }
+  .checklist .ico { font-size: 24px; line-height: 1.2; }
+  .checklist b { color: var(--navy); }
+  .checklist p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
+
+  .place-item { padding: 16px 0; border-top: 1px dashed var(--ice-2); }
+  .place-item:first-of-type { border-top: 0; padding-top: 0; }
+  .place-item h3 { font-size: 20px; color: var(--navy); }
+  .place-item p { margin: 4px 0 10px; color: var(--muted); font-size: 15px; }
+  .place-item a { font-weight: 600; color: var(--ember-dark); text-decoration: none; font-size: 15px; }
+  .place-item a:hover { text-decoration: underline; }
+
+  /* Upozornění */
+  .note {
+    margin-top: 24px; display: flex; gap: 18px; align-items: flex-start;
+    background: var(--ice-2); border-radius: var(--radius); padding: 24px 28px; color: var(--navy);
+  }
+  .note .ico { font-size: 28px; line-height: 1; }
+  .note p { margin: 0; }
+
+  /* Footer */
+  footer { background: var(--navy); color: var(--frost); padding: 56px 0; text-align: center; }
+  footer .big { font-family: var(--display); font-size: clamp(28px, 4vw, 40px); font-weight: 800; color: #fff; margin: 0 0 8px; }
+  footer p { margin: 0 0 24px; }
+  footer small { display: block; margin-top: 32px; font-size: 13px; opacity: .7; }
+
+  /* Responsive */
+  @media (max-width: 880px) {
+    .intro-grid, .two-col { grid-template-columns: 1fr; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .photo { transform: none; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    section { padding: 64px 0; }
+    .cards { grid-template-columns: 1fr; }
+    .when { flex-direction: column; width: 100%; max-width: 340px; }
+    .when > div { text-align: center; }
+    .countdown .unit { min-width: 68px; }
+    .countdown b { font-size: 28px; }
+    .timeline::before { left: 6px; }
+    .timeline li { grid-template-columns: 1fr; gap: 4px; padding-left: 32px; }
+    .timeline li::before { left: 0; }
+    .timeline time { text-align: left; }
+    .panel { padding: 26px 22px; }
+    .topbar .hide-sm { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .snow { display: none; }
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="snow" aria-hidden="true" id="snow"></div>
+
+  <div class="wrap topbar">
+    <div class="brand"><span class="brand-dot"></span> Nemrazy od splavu</div>
+    <nav>
+      <a href="#program">Program</a>
+      <span class="hide-sm">&nbsp;·&nbsp;<a href="#kde">Kde nás najdete</a></span>
+    </nav>
+  </div>
+
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Poslední koupání roku 2026</span>
+    <h1>Poslední ponor</h1>
+    <p class="place">Splav u Stříteže nad Bečvou</p>
+
+    <div class="when">
+      <div><small>Silvestr</small><strong>31. 12.</strong></div>
+      <div class="time"><small>Společný ponor</small><strong>12:31</strong></div>
+    </div>
+
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="unit"><b data-u="d">–</b><span>dní</span></div>
+      <div class="unit"><b data-u="h">–</b><span>hodin</span></div>
+      <div class="unit"><b data-u="m">–</b><span>minut</span></div>
+      <div class="unit"><b data-u="s">–</b><span>sekund</span></div>
+    </div>
+
+    <div class="actions">
+      <!-- TODO: až bude odkaz přímo na událost, vyměňte href -->
+      <a class="btn btn-primary" href="https://www.facebook.com/profile.php?id=61597348477274" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6c0-.9.6-1 1-1h2.5V1.1L14 1C10.3 1 9.5 3.7 9.5 5.5V8H7v4h2.5v11h4.5V12h3.2l.4-4H14z"/></svg>
+        Událost na Facebooku
+      </a>
+      <button class="btn btn-ghost" type="button" id="ics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Přidat do kalendáře
+      </button>
+    </div>
+  </div>
+
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#eef5fb" d="M0,40 C180,70 360,10 540,30 C720,50 900,70 1080,40 C1260,10 1350,30 1440,36 L1440,70 L0,70 Z"/>
+  </svg>
+</header>
+
+<main>
+
+  <section class="intro">
+    <div class="wrap intro-grid">
+      <div>
+        <span class="kicker">Rodí se tradice</span>
+        <p class="lead" style="margin-top:12px">Začali jsme loni ve třech, letos bychom z toho rádi udělali tradici.</p>
+        <p>Svoláváme otužilce a nadšence z okolí na poslední společnou koupačku roku v Bečvě u splavu. Rozloučíme se s rokem v ledové vodě, zahřejeme se u ohně a pak to celé zakončíme v hospodě.</p>
+        <div class="stat">
+          <div><b>3</b><span>otužilci loni</span></div>
+          <div><b>?</b><span>otužilců letos</span></div>
+        </div>
+      </div>
+      <figure class="photo" style="margin:0">
+        <img src="img/ponor.jpg" alt="Tři otužilci v kulichách v řece Bečvě pod zasněženým břehem, nápis 31.12. ve 12:31" width="1672" height="941" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="expect">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Co vás čeká</span>
+        <h2>Zázemí, zábava a trocha soutěžení</h2>
+      </div>
+      <div class="cards">
+        <div class="card"><div class="ico">🔥</div><h3>Ohniště</h3><p>Na zahřátí před ponorem i po něm. Kdo chce, opeče si špekáček.</p></div>
+        <div class="card"><div class="ico">🍵</div><h3>Teplý čaj</h3><p>Uvaříme čaj, aby bylo čím zahnat zimu.</p></div>
+        <div class="card"><div class="ico">🥂</div><h3>Přípitek ve vodě</h3><p>Ve 12:31 si připijeme přímo v Bečvě. Kelímky zajistíme.</p></div>
+        <div class="card"><div class="ico">🧶</div><h3>Soutěž o nejlepší kulich</h3><p>Odborná porota vybere vítěze, který si odnese kvalitní domácí pálenku.</p></div>
+        <div class="card"><div class="ico">🎟️</div><h3>Otužilecká tombola</h3><p>Každý, kdo se vykoupe, dostane lístek a může vyhrát cenu na památku.</p></div>
+        <div class="card"><div class="ico">🥪</div><h3>Občerstvení na sdílení</h3><p>Kdo co donese: řízky, chlebíčky, cukroví… uvidíme, co se sejde.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="program" id="program">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Jak to bude probíhat</span>
+        <h2>Program na Silvestra</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>od 11:00</time>
+          <div>
+            <h3>Sraz u splavu</h3>
+            <p>Budeme připraveni na místě. Přijďte dřív nebo později, jak vám to vyjde. Dáme si čaj, opečeme špekáček a ochutnáme, co kdo přinesl.</p>
+          </div>
+        </li>
+        <li class="key">
+          <time>12:31</time>
+          <div>
+            <h3>Společný ponor a přípitek</h3>
+            <p>Hlavní bod dne. Kelímky na přípitek zajistíme, se sklem se do vody nesmí. Místo na převlečení do plavek bude.</p>
+          </div>
+        </li>
+        <li>
+          <time>12:45–13:00</time>
+          <div>
+            <h3>Vyhlášení soutěže o nejlepší kulich</h3>
+            <p>Odborná porota vybere vítěze a předá mu cenu v podobě kvalitní domácí pálenky.</p>
+          </div>
+        </li>
+        <li>
+          <time>poté</time>
+          <div>
+            <h3>Přesun do hospody Květoň <span class="tag">10–15 min pěšky</span></h3>
+            <p>Čeká tam teplý vývar na zahřátí.</p>
+          </div>
+        </li>
+        <li>
+          <time>13:30–14:00</time>
+          <div>
+            <h3>Losování tomboly</h3>
+            <p>Přesný začátek upřesníme na místě podle toho, jak rychle se přesuneme. Lístek dostane každý otužilec při koupání.</p>
+          </div>
+        </li>
+        <li>
+          <time>pak</time>
+          <div>
+            <h3>Volná zábava</h3>
+            <p>Tím oficiální program končí. Zbytek Silvestra je na vás.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="kde">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="panel">
+          <span class="kicker">Co s sebou</span>
+          <h2 style="margin-top:8px">Nic složitého</h2>
+          <ul class="checklist">
+            <li><span class="ico">🩱</span><div><b>Plavky a ručník</b><p>A cokoli dalšího, v čem se vám dobře převléká. Teplé oblečení na potom se hodí taky.</p></div></li>
+            <li><span class="ico">🧶</span><div><b>Kulich</b><p>Ideálně takový, se kterým zabodujete v soutěži.</p></div></li>
+            <li><span class="ico">🍪</span><div><b>Něco na ochutnání</b><p>Klidně to, co zbylo po Vánocích. Budeme se dělit.</p></div></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <span class="kicker">Kde nás najdete</span>
+          <h2 style="margin-top:8px">Dvě zastávky</h2>
+          <div class="place-item">
+            <h3>📍 Splav na Bečvě</h3>
+            <p>Střítež nad Bečvou. Tady je sraz, ohniště i ponor.</p>
+            <!-- TODO: nahraďte přesným odkazem na místo (Mapy.cz → Sdílet) -->
+            <a href="https://mapy.cz/?q=splav%20St%C5%99%C3%ADte%C5%BE%20nad%20Be%C4%8Dvou" target="_blank" rel="noopener">Otevřít v Mapy.cz →</a>
+          </div>
+          <div class="place-item">
+            <h3>🍲 Hospoda Květoň</h3>
+            <p>Vývar, tombola a volná zábava. Od splavu 10–15 minut pěšky.</p>
+            <!-- TODO: nahraďte přesným odkazem na hospodu -->
+            <a href="https://mapy.cz/?q=hospoda%20Kv%C4%9Bto%C5%88%20St%C5%99%C3%ADte%C5%BE%20nad%20Be%C4%8Dvou" target="_blank" rel="noopener">Otevřít v Mapy.cz →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="note">
+        <span class="ico">⚠️</span>
+        <p><b>Nejsme žádní profesionálové</b>, jen parta nadšenců, kteří se chtějí společně rozloučit s rokem v ledové vodě. Připravíme drobné zázemí a přátelskou atmosféru. Celé setkání je dobrovolné a na vlastní nebezpečí. Každý se koupe podle svých možností a zkušeností.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Uvidíme se ve vodě!</p>
+    <p>Pořádá parta Nemrazy od splavu</p>
+    <a class="btn btn-primary" href="https://www.facebook.com/profile.php?id=61597348477274" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6c0-.9.6-1 1-1h2.5V1.1L14 1C10.3 1 9.5 3.7 9.5 5.5V8H7v4h2.5v11h4.5V12h3.2l.4-4H14z"/></svg>
+      Nemrazy od splavu na Facebooku
+    </a>
+    <small>Poslední ponor · 31. 12. 2026 · Střítež nad Bečvou</small>
+  </div>
+</footer>
+
+<script>
+  // Odpočet do společného ponoru (31. 12. 2026, 12:31 SEČ)
+  const PONOR = new Date("2026-12-31T12:31:00+01:00");
+  const KONEC = new Date("2026-12-31T18:00:00+01:00");
+  const cd = document.getElementById("countdown");
+  const pad = n => String(n).padStart(2, "0");
+
+  function tick() {
+    const now = new Date();
+    const diff = PONOR - now;
+    if (diff <= 0) {
+      const msg = now < KONEC ? "Jsme ve vodě! 🥶🥂" : "Díky všem, za rok zase u splavu!";
+      cd.outerHTML = '<p class="countdown-msg" aria-live="polite">' + msg + "</p>";
+      return;
+    }
+    const s = Math.floor(diff / 1000);
+    const parts = { d: Math.floor(s / 86400), h: Math.floor(s / 3600) % 24, m: Math.floor(s / 60) % 60, s: s % 60 };
+    for (const k in parts) cd.querySelector('[data-u="' + k + '"]').textContent = k === "d" ? parts[k] : pad(parts[k]);
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  // Přidat do kalendáře (.ics)
+  document.getElementById("ics").addEventListener("click", () => {
+    const ics = [
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Nemrazy od splavu//Posledni ponor//CS", "CALSCALE:GREGORIAN",
+      "BEGIN:VEVENT",
+      "UID:posledni-ponor-2026@nemrazy-od-splavu",
+      "DTSTAMP:20261214T000000Z",
+      "DTSTART:20261231T100000Z",
+      "DTEND:20261231T130000Z",
+      "SUMMARY:Poslední ponor – společný ponor ve 12:31",
+      "LOCATION:Splav\\, Střítež nad Bečvou",
+      "DESCRIPTION:Sraz od 11:00 u splavu. Společný ponor a přípitek ve 12:31. Pak přesun do hospody Květoň (vývar a tombola). S sebou plavky\\, ručník a kulich.",
+      "BEGIN:VALARM", "TRIGGER:-PT2H", "ACTION:DISPLAY", "DESCRIPTION:Poslední ponor – nezapomeň plavky a kulich!", "END:VALARM",
+      "END:VEVENT", "END:VCALENDAR"
+    ].join("\r\n");
+    const url = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
+    const a = Object.assign(document.createElement("a"), { href: url, download: "posledni-ponor.ics" });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  // Jemné sněžení v záhlaví
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const snow = document.getElementById("snow");
+    for (let i = 0; i < 40; i++) {
+      const f = document.createElement("i");
+      const size = 2 + Math.random() * 5;
+      Object.assign(f.style, {
+        left: Math.random() * 100 + "%",
+        width: size + "px", height: size + "px",
+        opacity: (0.25 + Math.random() * 0.5).toFixed(2),
+        animationDuration: (8 + Math.random() * 12) + "s",
+        animationDelay: (-Math.random() * 20) + "s"
+      });
+      snow.appendChild(f);
+    }
+  }
+</script>
+</body>
+</html>
