@@ -2,3 +2,6 @@
 *.pdf
 
 .vercel
+
+# Zdrojová grafika náhledu (na webu je img/nahled.jpg)
+/*.png
